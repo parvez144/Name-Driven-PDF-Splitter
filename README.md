@@ -3,10 +3,10 @@
 This tool splits a single PDF document into multiple individual PDF files, naming each one based on a list of names provided in an Excel file.
 
 ## Features
-- splits a PDF file page by page.
-- Automatically names output files using an Excel list.
-- Sanitizes filenames to prevent errors.
-- Robust error handling and directory management.
+- **Auto-detection**: Automatically finds any Excel (`.xlsx`) and PDF (`.pdf`) files in the folder.
+- **Easy Names**: Automatically names output files based on the "Name" column in your Excel.
+- **Smart Formatting**: Cleans filenames to ensure they are valid and safe.
+- **Automatic Setup**: Automatically creates the `Split/` folder if it's missing.
 
 ## Prerequisites
 - Python 3.6+
@@ -20,14 +20,16 @@ This tool splits a single PDF document into multiple individual PDF files, namin
    ```
 
 ## Usage
-1. Prepare your input files:
-   - `staff_ids.xlsx`: An Excel file with a column named **Name**.
-   - `document.pdf`: The PDF file you want to split.
-2. Run the script:
+1. **Prepare your input files**:
+   - Place one Excel file (`.xlsx`) containing a **Name** column.
+   - Place one PDF file (`.pdf`) you want to split.
+   - *(Note: The script automatically detects these files, so you don't need exact names like `name_list.xlsx` or `document.pdf` anymore!)*
+2. **Run the script**:
    ```bash
    python main.py
    ```
-3. The splitted PDF files will be saved in the `Split/` directory.
+3. **Check the results**:
+   - The individual PDF files will be saved in the `Split/` directory.
 
 ## File Structure
 - `main.py`: The main execution script.
